@@ -1,0 +1,88 @@
+{
+  "ox349": [
+    {
+      "filename": "run23_lane6.ox349.txt",
+      "bytes": 3007121640,
+      "sha256": "58fb6b198be3bec78beff79e4933e8f71d42553ed6d5c22bc84e14ca8b5eecd0",
+      "reads": 14079801,
+      "lengths_nt": {
+        "76": 14079801
+      },
+      "malformed_records": 0,
+      "trailing_bytes": 0,
+      "matches": {
+        "pdk-1": {
+          "+": {
+            "T": 1
+          },
+          "-": {
+            "T": 4
+          }
+        },
+        "him-5": {
+          "+": {},
+          "-": {
+            "A": 1
+          }
+        }
+      }
+    },
+    {
+      "filename": "run23_lane8_ox349.txt",
+      "bytes": 2648001226,
+      "sha256": "f379b950ecf0cb559fcfe490fd344492e99271937ed3dd1da6738c5642796f65",
+      "reads": 12395067,
+      "lengths_nt": {
+        "76": 12395067
+      },
+      "malformed_records": 0,
+      "trailing_bytes": 0,
+      "matches": {
+        "pdk-1": {
+          "+": {
+            "T": 3
+          },
+          "-": {
+            "T": 2
+          }
+        },
+        "him-5": {
+          "+": {
+            "A": 1
+          },
+          "-": {
+            "A": 1
+          }
+        }
+      }
+    }
+  ],
+  "ox341": [
+    {
+      "filename": "Run_18_lane_3_ox341.clc",
+      "bytes": 616795440,
+      "header_reads": 3129593
+    },
+    {
+      "filename": "Run_18_lane_4_ox341.clc",
+      "bytes": 1361456928,
+      "header_reads": 6909495
+    },
+    {
+      "filename": "Run_19_lane_3_ox341.clc",
+      "bytes": 1643032912,
+      "header_reads": 8330350
+    },
+    {
+      "filename": "Run_20_lane_4_ox341.clc",
+      "bytes": 1768891056,
+      "header_reads": 8974388
+    }
+  ],
+  "S25": {
+    "reads": 27343826,
+    "matched": 26422322,
+    "unmatched": 921504,
+    "length_nt": 76
+  }
+}

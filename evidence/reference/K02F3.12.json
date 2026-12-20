@@ -1,0 +1,72 @@
+{
+  "id": "WBGene00019334",
+  "display_name": "K02F3.12",
+  "assembly_name": "WBcel235",
+  "seq_region_name": "III",
+  "strand": 1,
+  "transcripts": [
+    {
+      "id": "K02F3.12a.1",
+      "canonical": true,
+      "exons": [
+        [
+          856560,
+          856772
+        ],
+        [
+          856823,
+          857415
+        ],
+        [
+          857465,
+          857927
+        ],
+        [
+          858239,
+          858485
+        ],
+        [
+          859654,
+          860090
+        ]
+      ],
+      "coding_interval": [
+        856575,
+        860048
+      ],
+      "protein_length": 631
+    },
+    {
+      "id": "K02F3.12b.1",
+      "canonical": false,
+      "exons": [
+        [
+          856639,
+          856772
+        ],
+        [
+          856823,
+          857415
+        ],
+        [
+          857465,
+          857927
+        ],
+        [
+          858239,
+          858485
+        ],
+        [
+          859654,
+          860048
+        ]
+      ],
+      "coding_interval": [
+        856644,
+        860048
+      ],
+      "protein_length": 608
+    }
+  ],
+  "source_url": "https://rest.ensembl.org/lookup/symbol/caenorhabditis_elegans/K02F3.12?expand=1"
+}

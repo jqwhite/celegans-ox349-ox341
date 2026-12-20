@@ -1,0 +1,56 @@
+{
+  "III:1028769": {
+    "source": "C04",
+    "table_data_row": 13,
+    "consensus_position": null,
+    "reference": "C",
+    "allele": "-",
+    "support": 10,
+    "depth": 10
+  },
+  "III:1153121": {
+    "source": "C04",
+    "table_data_row": 14,
+    "consensus_position": null,
+    "reference": "T",
+    "allele": "-",
+    "support": 8,
+    "depth": 8
+  },
+  "III:1323866": {
+    "source": "C03",
+    "table_data_row": 253,
+    "consensus_position": 1310818,
+    "reference": "G",
+    "allele": "A",
+    "support": 6,
+    "depth": 6
+  },
+  "III:857717": {
+    "source": "C03",
+    "table_data_row": 252,
+    "consensus_position": 849236,
+    "reference": "G",
+    "allele": "A",
+    "support": 53,
+    "depth": 53
+  },
+  "V:14091451": {
+    "source": "C02",
+    "table_data_row": 593,
+    "consensus_position": 13959895,
+    "reference": "G",
+    "allele": "A",
+    "support": 6,
+    "depth": 6
+  },
+  "X:1326423": {
+    "source": "C01",
+    "table_data_row": 70,
+    "consensus_position": 1298766,
+    "reference": "C",
+    "allele": "T",
+    "support": 25,
+    "depth": 25
+  }
+}

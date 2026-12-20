@@ -1,0 +1,68 @@
+{
+  "id": "WBGene00001864",
+  "display_name": "him-5",
+  "assembly_name": "WBcel235",
+  "seq_region_name": "V",
+  "strand": 1,
+  "transcripts": [
+    {
+      "id": "D1086.4a.1",
+      "canonical": true,
+      "exons": [
+        [
+          14090426,
+          14090926
+        ],
+        [
+          14091111,
+          14091209
+        ],
+        [
+          14091297,
+          14091427
+        ],
+        [
+          14091473,
+          14091701
+        ],
+        [
+          14091751,
+          14091843
+        ],
+        [
+          14092070,
+          14092161
+        ],
+        [
+          14092258,
+          14092454
+        ]
+      ],
+      "coding_interval": [
+        14090881,
+        14092326
+      ],
+      "protein_length": 252
+    },
+    {
+      "id": "D1086.4b.1",
+      "canonical": false,
+      "exons": [
+        [
+          14092087,
+          14092161
+        ],
+        [
+          14092258,
+          14092326
+        ]
+      ],
+      "coding_interval": [
+        14092087,
+        14092326
+      ],
+      "protein_length": 47
+    }
+  ],
+  "source_url": "https://rest.ensembl.org/lookup/symbol/caenorhabditis_elegans/him-5?expand=1"
+}
